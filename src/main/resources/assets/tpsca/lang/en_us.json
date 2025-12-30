@@ -1,0 +1,7 @@
+{
+  "tpsca.footer": "TPS: %s MSPT: %s",
+  "tpsca.config.title": "TpsCa Config",
+  "key.categories.tpsca": "TpsCa",
+  "key.tpsca.toggle": "Toggle TPS footer",
+  "key.tpsca.config": "Open TpsCa config"
+}
