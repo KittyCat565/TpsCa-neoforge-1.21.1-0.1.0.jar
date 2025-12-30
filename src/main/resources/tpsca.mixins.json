@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.anvilcraft.tpsca.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "tpsca.refmap.json",
+  "client": [
+    "ClientGamePacketListenerMixin",
+    "GuiMixin",
+    "MinecraftMixin",
+    "PlayerTabOverlayAccessor",
+    "PlayerTabOverlayPingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
